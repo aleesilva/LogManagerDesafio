@@ -1,0 +1,14 @@
+[
+  { "event_id": "evt-001", "order_id": "PED-100", "type": "created",       "occurred_at": "2026-11-26T09:00:00Z", "payload": { "store": "Loja A", "value": 150.00 } },
+  { "event_id": "evt-002", "order_id": "PED-100", "type": "ready_to_ship", "occurred_at": "2026-11-26T09:10:00Z", "payload": {} },
+  { "event_id": "evt-004", "order_id": "PED-100", "type": "delivered",     "occurred_at": "2026-11-26T11:00:00Z", "payload": {} },
+  { "event_id": "evt-003", "order_id": "PED-100", "type": "shipped",       "occurred_at": "2026-11-26T09:30:00Z", "payload": {} },
+  { "event_id": "evt-004", "order_id": "PED-100", "type": "delivered",     "occurred_at": "2026-11-26T11:00:00Z", "payload": {} },
+
+  { "event_id": "evt-010", "order_id": "PED-200", "type": "created",       "occurred_at": "2026-11-26T10:00:00Z", "payload": { "store": "Loja B", "value": 80.00 } },
+  { "event_id": "evt-011", "order_id": "PED-200", "type": "cancelled",     "occurred_at": "2026-11-26T10:05:00Z", "payload": {} },
+  { "event_id": "evt-012", "order_id": "PED-200", "type": "shipped",       "occurred_at": "2026-11-26T10:20:00Z", "payload": {} },
+
+  { "event_id": "evt-020", "order_id": "PED-300", "type": "delivered",     "occurred_at": "2026-11-26T12:00:00Z", "payload": {} },
+  { "event_id": "evt-021", "order_id": "PED-300", "type": "created",       "occurred_at": "2026-11-26T08:00:00Z", "payload": { "store": "Loja C", "value": 200.00 } }
+]
