@@ -14,3 +14,5 @@ type EventResult struct {
 	Outcome Outcome
 	Reason  string
 }
+
+type EventResults []EventResult
